@@ -46,9 +46,13 @@ const NavLogo = styled.div`
   color: inherit;
 `;
 const Logo = styled.img`
-  height: 70px;   /* increase size */
-  width: auto;    /* keep aspect ratio */
-  object-fit: contain;
+  height: 80px;
+  width: auto;
+  max-height: 90px;
+
+  @media screen and (max-width: 768px) {
+    height: 55px;  /* smaller on mobile */
+  }
 `;
 
 const NavItems = styled.ul`
